@@ -1,5 +1,5 @@
 package ua.university;
 
 public enum ProjectStatus {
-    PRJCTcreated, PRJCTconfirmed, PRJCTcompleted, PRJCTcanceleds
+    PRJCTcreated, PRJCTconfirmed, PRJCTcompleted, PRJCTcanceled;
 }
