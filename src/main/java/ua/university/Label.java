@@ -12,4 +12,12 @@ public class Label {
     @Override public int hashCode() {
         return Objects.hash(lbl);
     }
+
+    @Override
+    public String toString() {
+        return "Label{" +
+                "label = " + lbl +
+                '}';
+    }
 }
+
